@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102b3a">
+<script>document.documentElement.classList.add('js');</script>
+<title>Dr. Hamid Zouggari | Materials Chemistry & Water Remediation</title>
+<meta name="description" content="Dr. Hamid Zouggari — PhD in Physical and Analytical Chemistry. Research in functional materials, advanced oxidation, photocatalysis, adsorption and water treatment.">
+<meta property="og:title" content="Dr. Hamid Zouggari | Materials Chemistry & Water Remediation">
+<meta property="og:description" content="Research, publications and collaborations in functional materials and water treatment chemistry.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#142e3b;--ink-2:#214452;--paper:#f5f3ed;--paper-2:#ebe9e1;--white:#fffefa;
+  --text:#43545a;--muted:#718087;--line:rgba(20,46,59,.14);--teal:#4c938e;--teal-dark:#2d6d6b;
+  --copper:#c17a50;--pale-teal:#e2efeb;--shadow:0 24px 70px rgba(16,43,58,.11);
+  --serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif;--display:'Manrope',Arial,sans-serif;
+  --max:1180px;--pad:clamp(20px,5vw,58px);--nav-h:76px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h) + 20px)}
+body{background:var(--paper);color:var(--text);font:16px/1.7 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.no-scroll{overflow:hidden}
+a{color:inherit}
+img{display:block;max-width:100%}
+button,input{font:inherit}
+button{cursor:pointer}
+::selection{background:var(--teal);color:white}
+.wrap{width:min(100%,var(--max));margin-inline:auto;padding-inline:var(--pad)}
+.eyebrow{display:flex;align-items:center;gap:12px;color:var(--teal-dark);font:700 10px/1 var(--display);letter-spacing:.2em;text-transform:uppercase}
+.eyebrow:before{content:"";width:27px;height:1px;background:var(--copper)}
+h1,h2,h3,h4{color:var(--ink);font-family:var(--display);line-height:1.12;letter-spacing:-.045em}
+h1{font-size:clamp(46px,7vw,84px);font-weight:700}
+h2{font-size:clamp(34px,4.5vw,55px);font-weight:700}
+h3{font-size:clamp(21px,2.4vw,28px);font-weight:700}
+p+p{margin-top:14px}
+.muted{color:var(--muted)}
+.section{padding-block:clamp(76px,10vw,126px)}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:clamp(34px,5vw,58px)}
+.section-head>div{max-width:700px}
+.section-head h2{margin-top:17px}
+.section-lead{max-width:420px;color:var(--muted);font-size:15px}
+/* top progress + navigation */
+.progress{height:3px;position:fixed;inset:0 auto auto 0;width:0;background:var(--copper);z-index:120;transition:width .08s linear}
+.nav{height:var(--nav-h);position:sticky;top:0;z-index:100;background:rgba(245,243,237,.91);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.nav-in{width:min(100%,var(--max));height:100%;margin:auto;padding-inline:var(--pad);display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);min-width:max-content}
+.brand-mark{width:39px;height:39px;border-radius:13px;background:var(--ink);color:#f7f4eb;display:grid;place-items:center;font:800 14px var(--display);letter-spacing:-.07em;position:relative;overflow:hidden}
+.brand-mark:after{content:"";position:absolute;width:29px;height:29px;border:1px solid rgba(255,255,255,.22);border-radius:50%;transform:translate(11px,11px)}
+.brand-text{font:700 14px/1.15 var(--display);letter-spacing:-.025em}.brand-text span{display:block;color:var(--muted);font:500 10px var(--sans);letter-spacing:.12em;text-transform:uppercase;margin-top:4px}
+.nav-links{display:flex;align-items:center;gap:clamp(15px,2.4vw,30px)}
+.nav-links a{font:600 12px var(--display);color:#53636a;text-decoration:none;transition:color .2s}
+.nav-links a:hover,.nav-links a.active{color:var(--teal-dark)}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.icon-btn{width:39px;height:39px;border:1px solid var(--line);background:transparent;border-radius:50%;color:var(--ink);display:grid;place-items:center;transition:.2s}
+.icon-btn:hover{background:var(--ink);color:white;border-color:var(--ink)}
+.menu-btn{display:none}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:14px 21px;border-radius:4px;background:var(--teal-dark);color:#fff;text-decoration:none;border:1px solid var(--teal-dark);font:700 12px var(--display);letter-spacing:.015em;transition:transform .25s,background .25s,border-color .25s,box-shadow .25s}
+.btn:hover{background:var(--ink);border-color:var(--ink);transform:translateY(-3px);box-shadow:0 12px 25px rgba(16,43,58,.18)}
+.btn svg{transition:transform .2s}.btn:hover svg{transform:translateX(4px)}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.34);color:white}.btn-ghost:hover{background:white;color:var(--ink);border-color:white}
+.btn-light{background:transparent;color:var(--ink);border-color:var(--line)}.btn-light:hover{color:white}
+/* hero */
+.hero{background:var(--ink);color:#e7eeeb;min-height:min(770px,calc(100vh - var(--nav-h)));position:relative;overflow:hidden;isolation:isolate}
+.hero:before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(ellipse at 74% 45%,rgba(76,147,142,.22),transparent 34%),radial-gradient(ellipse at 12% 92%,rgba(193,122,80,.12),transparent 30%),linear-gradient(120deg,#102b3a,#183c48 70%,#102b3a)}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;opacity:.14;background-image:linear-gradient(rgba(255,255,255,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.12) 1px,transparent 1px);background-size:72px 72px;mask-image:linear-gradient(90deg,transparent,black 55%,black)}
+.hero-inner{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(320px,.92fr);align-items:center;gap:clamp(35px,7vw,90px);min-height:670px;padding-block:clamp(58px,7vw,94px);position:relative}
+.hero-copy{position:relative;z-index:2;padding-block:25px}
+.hero .eyebrow{color:#a9c9c1}.hero .eyebrow:before{background:var(--copper)}
+.hero h1{color:#f7f5ed;margin-top:25px;max-width:760px;font-size:clamp(50px,7.1vw,88px);line-height:1.01;letter-spacing:-.065em}
+.hero h1 em{font-family:var(--serif);font-weight:500;color:#9dc9bd;letter-spacing:-.055em}
+.hero-sub{color:#c4d1d0;font-size:clamp(16px,1.5vw,18px);max-width:610px;margin-top:24px;line-height:1.8}
+.hero-role{margin-top:23px;color:#d8ad8d;font:700 10px var(--display);letter-spacing:.16em;text-transform:uppercase}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero-note{display:flex;align-items:center;gap:13px;margin-top:46px;color:#a7b8b9;font-size:12px}
+.hero-note:before{content:"";width:36px;height:1px;background:var(--copper)}
+.hero-visual{min-height:510px;position:relative;display:grid;place-items:center}
+.orbit{position:absolute;width:min(94%,490px);aspect-ratio:1;border:1px solid rgba(175,211,202,.27);border-radius:50%;animation:orbit 42s linear infinite}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(175,211,202,.2);border-radius:50%;inset:9% -9%;transform:rotate(62deg)}
+.orbit:after{inset:18% -18%;transform:rotate(-54deg)}
+.orbit-dot{position:absolute;width:10px;height:10px;border-radius:50%;background:var(--copper);box-shadow:0 0 0 7px rgba(193,122,80,.13);top:14%;right:14%}
+.portrait-frame{width:min(72%,330px);aspect-ratio:.78;position:relative;z-index:2;border-radius:160px 160px 12px 12px;padding:9px;background:linear-gradient(145deg,rgba(255,255,255,.66),rgba(255,255,255,.08));box-shadow:0 30px 80px rgba(0,0,0,.24);transform:rotate(2deg)}
+.portrait-frame img{width:100%;height:100%;object-fit:cover;border-radius:155px 155px 7px 7px;background:#f4f2ec}
+.portrait-frame:after{content:"";position:absolute;inset:16px -16px -16px 16px;border:1px solid rgba(193,122,80,.75);border-radius:155px 155px 7px 7px;z-index:-1}
+.visual-label{position:absolute;z-index:3;background:rgba(245,243,237,.95);color:var(--ink);box-shadow:0 13px 36px rgba(0,0,0,.18);padding:13px 16px;border-radius:3px}
+.visual-label small{display:block;color:var(--teal-dark);font:700 8px var(--display);letter-spacing:.17em;text-transform:uppercase}
+.visual-label strong{display:block;font:700 13px var(--display);margin-top:3px}
+.label-one{left:0;bottom:16%;}.label-two{right:-2%;top:20%}
+.molecule{position:absolute;width:120px;height:120px;right:-4%;bottom:5%;opacity:.85}
+.molecule svg{width:100%;height:100%}
+.hero-scroll{position:absolute;bottom:24px;right:var(--pad);display:flex;align-items:center;gap:12px;color:#93a9a9;font:700 9px var(--display);letter-spacing:.18em;text-transform:uppercase;writing-mode:vertical-rl}
+.hero-scroll:after{content:"";height:42px;width:1px;background:linear-gradient(var(--copper),transparent)}
+@keyframes orbit{to{transform:rotate(360deg)}}
+/* stats */
+.stats{background:#e9e8df;border-bottom:1px solid var(--line)}
+.stats-in{display:grid;grid-template-columns:repeat(5,1fr);padding-block:27px;gap:18px}
+.stat{padding-left:19px;border-left:1px solid rgba(20,46,59,.18)}.stat:first-child{border-left:0;padding-left:0}
+.stat strong{display:block;color:var(--ink);font:800 clamp(27px,3.4vw,39px)/1 var(--display);letter-spacing:-.055em}
+.stat span{display:block;color:var(--muted);font-size:11px;margin-top:7px}
+/* about */
+.about-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(280px,.75fr);gap:clamp(36px,7vw,92px);align-items:start}
+.about-copy h2{margin-top:19px;max-width:700px}.about-copy .intro{font-size:19px;line-height:1.65;color:var(--ink-2);margin-top:25px}
+.about-copy p{font-size:15px}.about-aside{background:var(--white);border:1px solid var(--line);padding:9px 25px;border-radius:5px;box-shadow:var(--shadow)}
+.fact{padding:18px 0;border-bottom:1px solid var(--line)}.fact:last-child{border:0}
+.fact dt{color:var(--teal-dark);font:700 9px var(--display);letter-spacing:.16em;text-transform:uppercase}.fact dd{color:var(--ink);font-size:13px;line-height:1.55;margin-top:6px}
+/* research */
+.research-section{background:#eaece5;position:relative;overflow:hidden}
+.research-section:after{content:"H₂O";position:absolute;right:-15px;top:18px;font:800 clamp(130px,24vw,290px)/1 var(--display);color:rgba(20,46,59,.035);pointer-events:none}
+.research-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;position:relative;z-index:1}
+.research-card{background:var(--white);border:1px solid rgba(20,46,59,.1);border-radius:7px;overflow:hidden;transition:transform .35s,box-shadow .35s;display:flex;flex-direction:column;min-width:0}
+.research-card:hover{transform:translateY(-8px);box-shadow:var(--shadow)}
+.research-image{height:218px;position:relative;overflow:hidden;background:#dfe8e2}
+.research-image img{width:100%;height:100%;object-fit:cover;transition:transform .65s}.research-card:hover .research-image img{transform:scale(1.055)}
+.research-image:after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,rgba(12,35,44,.22))}
+.card-index{position:absolute;top:15px;left:15px;z-index:1;background:rgba(245,243,237,.95);color:var(--ink);font:800 10px var(--display);padding:8px 10px;border-radius:3px}
+.research-body{padding:25px 24px 22px;display:flex;flex-direction:column;flex:1}
+.research-kicker{font:700 9px var(--display);letter-spacing:.16em;text-transform:uppercase;color:var(--teal-dark)}
+.research-body h3{margin-top:11px;min-height:58px}.research-body p{font-size:13.5px;margin-top:12px;line-height:1.7}
+.tag-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}.tag{font-size:10px;padding:5px 8px;background:var(--pale-teal);color:#376d68;border-radius:2px}
+.expand-btn{border:0;border-top:1px solid var(--line);background:transparent;text-align:left;padding:15px 24px;color:var(--teal-dark);font:700 11px var(--display);display:flex;justify-content:space-between;align-items:center}
+.expand-btn span{transition:transform .25s;font-size:17px}.expand-btn[aria-expanded="true"] span{transform:rotate(45deg)}
+.card-more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}.card-more>div{overflow:hidden}.research-card.open .card-more{grid-template-rows:1fr}.card-more p{padding:0 24px 22px;margin:0;font-size:13px;color:var(--muted)}
+/* profile toolkit */
+.toolkit{display:grid;grid-template-columns:.7fr 1.3fr;gap:clamp(30px,6vw,75px);align-items:start}
+.toolkit-intro h2{margin-top:17px}.toolkit-intro p{margin-top:20px;font-size:15px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;border-bottom:1px solid var(--line);padding-bottom:12px}
+.tab{border:1px solid var(--line);border-radius:3px;background:transparent;padding:9px 13px;color:var(--muted);font:700 10px var(--display);transition:.2s}
+.tab[aria-selected="true"],.tab:hover{background:var(--ink);border-color:var(--ink);color:white}
+.tab-panel{padding:25px 0 0;animation:fadeUp .35s ease}.tab-panel h3{font-size:20px}
+.skill-list{display:flex;flex-wrap:wrap;gap:9px;margin-top:19px}.skill{border:1px solid var(--line);background:var(--white);border-radius:3px;padding:10px 13px;color:var(--ink-2);font-size:12px}
+.nav-social{color:#0a66c2;text-decoration:none;flex:0 0 39px}.nav-social:hover{background:#0a66c2;color:#fff;border-color:#0a66c2}.cv-hero-btn{border-color:rgba(255,255,255,.4)}.cv-hero-btn:hover{background:#f7f5ed;color:var(--ink);border-color:#f7f5ed}
+.characterization-layout{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(250px,.88fr);gap:26px;align-items:center;margin-top:6px}
+.characterization-skills h3{font-size:20px;max-width:470px}
+.tem-figure{margin:0;background:var(--white);border:1px solid var(--line);border-radius:6px;overflow:hidden;box-shadow:0 15px 36px rgba(16,43,58,.10);transition:transform .28s,box-shadow .28s}
+.tem-figure:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.tem-figure>a{display:block;background:#e9efeb;overflow:hidden}
+.tem-figure img{width:100%;height:215px;object-fit:cover;transition:transform .45s ease}
+.tem-figure>a:hover img{transform:scale(1.035)}
+.tem-caption{display:block;padding:13px 15px 15px}
+.tem-caption strong{display:block;color:var(--ink);font:700 13px var(--display)}
+.tem-caption span{display:block;margin-top:3px;color:var(--muted);font-size:11px}
+.tem-caption small{display:block;margin-top:7px;color:var(--muted);font-size:9px;line-height:1.5}
+.tem-caption small a{color:var(--teal-dark);text-underline-offset:2px}
+@keyframes fadeUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* illustrated teaching panels */
+.teaching-card{padding:0;min-height:0;display:flex;flex-direction:column}
+.teach-visual{height:154px;display:grid;place-items:center;overflow:hidden;background:linear-gradient(135deg,#e6efeb,#d8e8e3);border-bottom:1px solid rgba(20,46,59,.08);position:relative}
+.teach-visual:after{content:"";position:absolute;inset:auto 0 0;height:38px;background:linear-gradient(transparent,rgba(16,43,58,.045));pointer-events:none}
+.teach-visual svg{width:100%;height:100%;max-width:390px;display:block}
+.teaching-card .offer-content{padding:22px 24px 25px;flex:1}
+.teaching-card .offer-num{display:inline-flex;align-items:center;gap:7px}
+.teaching-card h3{margin-top:12px}
+/* international research network */
+.collaboration-network{background:var(--white);position:relative;overflow:hidden}
+.collaboration-network:after{content:"GLOBAL";position:absolute;right:-18px;top:35px;font:800 clamp(90px,17vw,210px)/1 var(--display);letter-spacing:-.09em;color:rgba(20,46,59,.025);pointer-events:none}
+.network-intro{max-width:760px}
+.network-intro h2{margin-top:17px}
+.network-intro p{max-width:720px;margin-top:18px;font-size:15px;color:var(--muted)}
+.logo-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:42px;position:relative;z-index:1}
+.logo-card{min-height:174px;padding:20px 14px 17px;background:var(--paper);border:1px solid var(--line);border-radius:6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;text-decoration:none;transition:transform .28s,box-shadow .28s,border-color .28s;overflow:hidden}
+.logo-card:hover,.logo-card:focus-visible{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(76,147,142,.55);outline:none}
+.logo-frame{width:100%;height:78px;display:flex;align-items:center;justify-content:center}
+.logo-frame img{max-width:100%;max-height:76px;width:auto;height:auto;object-fit:contain;filter:grayscale(1);opacity:.82;transition:filter .25s,opacity .25s}
+.logo-card:hover .logo-frame img,.logo-card:focus-visible .logo-frame img{filter:none;opacity:1}
+.logo-frame img.uca-logo{max-height:82px;max-width:60px}
+.logo-frame img.henu-logo{max-height:80px;max-width:100px}
+.logo-frame img.cintecx-logo{max-width:160px;max-height:74px}
+.logo-frame img.alfaisal-logo{max-width:185px;max-height:76px}
+.logo-card strong{font:700 12px/1.3 var(--display);color:var(--ink)}
+.logo-card small{font-size:10px;color:var(--muted);margin-top:-9px}
+.network-note{margin-top:18px;color:var(--muted);font-size:11px;max-width:850px}
+/* MSCA Seal of Excellence recognition */
+.recognition{background:var(--ink);color:#d9e2df;position:relative;overflow:hidden}
+.recognition:before{content:"";position:absolute;right:-140px;top:-210px;width:500px;height:500px;border:1px solid rgba(157,201,189,.14);border-radius:50%;box-shadow:0 0 0 46px rgba(157,201,189,.025),0 0 0 95px rgba(157,201,189,.02)}
+.recognition h2{color:#f7f5ed;margin-top:16px}
+.recognition .eyebrow{color:#9dc9bd}
+.recognition-layout{display:grid;grid-template-columns:minmax(270px,34%) minmax(0,1fr);gap:clamp(28px,5vw,62px);align-items:center;position:relative;z-index:1}
+.seal-card{background:#fff;border-radius:8px;padding:0;display:block;overflow:hidden;min-height:0;aspect-ratio:5/3;box-shadow:0 24px 55px rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.55)}
+.seal-card a{display:block;width:100%;height:100%;}
+.seal-card img{display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center}
+.recognition-copy{max-width:780px}
+.recognition-copy .recognition-lead{font:600 18px/1.6 var(--serif);color:#e7eee8;margin-top:14px}
+.recognition-copy p{color:#afc0bc;font-size:13.5px;margin-top:13px;max-width:750px}
+.project-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.project-meta span{border:1px solid rgba(157,201,189,.25);border-radius:3px;padding:7px 10px;color:#b9d6cc;font:700 9px var(--display);letter-spacing:.08em;text-transform:uppercase}
+.recognition-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:25px}
+.recognition-actions .btn-ghost{border-color:rgba(255,255,255,.28)}
+.recognition-footnote{margin-top:14px;color:#91a7a5;font-size:10.5px}
+body.dark-mode .collaboration-network{background:#13252d}
+body.dark-mode .logo-card{background:#1b3038;border-color:var(--line)}
+body.dark-mode .logo-card strong{color:#eaf0eb}
+body.dark-mode .collaboration-network:after{color:rgba(255,255,255,.025)}
+body.dark-mode .teach-visual{background:linear-gradient(135deg,#203d41,#1a3138)}
+body.dark-mode .tem-figure{background:#1a3038;border-color:var(--line)}
+body.dark-mode .tem-caption strong{color:var(--ink)}
+body.dark-mode .tem-caption small a{color:#9dc9bd}
+@media(max-width:960px){.logo-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.logo-card{min-height:160px}}
+@media(max-width:760px){.characterization-layout{grid-template-columns:1fr}.tem-figure img{height:245px}.recognition-layout{grid-template-columns:minmax(0,1fr);gap:25px}.seal-card{width:min(100%,460px);justify-self:start}.logo-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.logo-card:last-child{grid-column:1/-1;max-width:calc(50% - 7px);justify-self:center;width:100%}}
+@media(max-width:560px){.recognition-layout{grid-template-columns:1fr}.seal-card{width:100%;max-width:460px;min-height:0;justify-self:start}.recognition-copy{text-align:left}.logo-grid{gap:10px}.logo-card{min-height:145px;padding:14px 10px}.teach-visual{height:142px}}
+
+/* publications */
+.publications{background:var(--ink);color:#d9e2df;position:relative;overflow:hidden}
+.publications:before{content:"";position:absolute;width:500px;height:500px;border:1px solid rgba(157,201,189,.12);border-radius:50%;right:-180px;top:-240px;box-shadow:0 0 0 45px rgba(157,201,189,.025),0 0 0 95px rgba(157,201,189,.025)}
+.publications h2{color:#f7f5ed}.publications .eyebrow{color:#9dc9bd}.publications .section-lead{color:#a8bab8}
+.pub-toolbar{display:flex;gap:12px;align-items:center;margin-bottom:23px;flex-wrap:wrap;position:relative;z-index:1}
+.search-wrap{position:relative;flex:1;min-width:220px}.search-wrap svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:#8da4a2}
+.pub-search{width:100%;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.19);border-radius:3px;color:#fff;padding:12px 14px 12px 42px;font-size:12px;outline:none}
+.pub-search::placeholder{color:#91a7a5}.pub-search:focus{border-color:#8dbeb1}
+.filter-group{display:flex;gap:7px;flex-wrap:wrap}.filter-btn{border:1px solid rgba(255,255,255,.2);background:transparent;color:#afc0bd;padding:10px 13px;border-radius:3px;font:700 10px var(--display);transition:.2s}
+.filter-btn[aria-pressed="true"],.filter-btn:hover{background:#9dc9bd;color:var(--ink);border-color:#9dc9bd}
+.pub-list{border-top:1px solid rgba(255,255,255,.18);position:relative;z-index:1}
+.pub-item{display:grid;grid-template-columns:74px minmax(0,1fr) auto;gap:18px;align-items:center;padding:19px 0;border-bottom:1px solid rgba(255,255,255,.14);transition:padding .2s}
+.pub-item:hover{padding-inline:10px;background:rgba(255,255,255,.035)}
+.pub-year{font:800 13px var(--display);color:#d7a17d}.pub-title{font:700 14px/1.45 var(--display);color:#f5f4ed}.pub-journal{font-size:11px;color:#a8bab8;margin-top:5px}.pub-tags{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}.pub-badge{font:700 8px var(--display);letter-spacing:.1em;text-transform:uppercase;padding:4px 7px;border-radius:2px;background:rgba(157,201,189,.14);color:#9dc9bd}
+.pub-link{border:1px solid rgba(157,201,189,.35);color:#9dc9bd;text-decoration:none;font:700 10px var(--display);padding:10px 12px;border-radius:3px;white-space:nowrap;transition:.2s}.pub-link:hover{background:#9dc9bd;color:var(--ink)}
+.pub-empty{padding:24px 0;color:#a8bab8;font-size:13px;display:none}
+.scholar-line{margin-top:25px;color:#a8bab8;font-size:12px}.scholar-line a{color:#9dc9bd;text-underline-offset:3px}
+/* teaching and collaboration */
+.offer-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:35px}
+.offer-card{padding:25px;background:var(--white);border:1px solid var(--line);border-radius:5px;min-height:225px;position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.offer-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.offer-num{color:var(--copper);font:800 11px var(--display);letter-spacing:.12em}.offer-card h3{font-size:20px;margin-top:20px}.offer-card p{font-size:13px;margin-top:12px}.offer-card ul{margin:14px 0 0 16px;color:var(--muted);font-size:12px}.offer-card li{padding:2px 0}
+.collab{background:#e8ece5;border-block:1px solid var(--line)}
+.collab-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:65px;align-items:start}
+.collab-grid h2{margin-top:18px}.collab-grid>div>p{margin-top:18px;font-size:14px}
+.process{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 25px}
+.process-step{border-top:1px solid rgba(20,46,59,.2);padding-top:16px}.step-num{font:800 10px var(--display);color:var(--copper)}.process-step h3{font-size:16px;margin-top:8px}.process-step p{font-size:12.5px;margin-top:7px}
+/* contact */
+.contact-section{background:var(--paper);position:relative;overflow:hidden}
+.contact-box{background:var(--ink);color:#e7eeeb;border-radius:8px;padding:clamp(34px,6vw,76px);position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.contact-box:after{content:"";position:absolute;right:-100px;bottom:-220px;width:480px;height:480px;border:1px solid rgba(157,201,189,.23);border-radius:50%;box-shadow:0 0 0 38px rgba(157,201,189,.04),0 0 0 78px rgba(157,201,189,.035),0 0 0 120px rgba(157,201,189,.025)}
+.contact-inner{position:relative;z-index:1;max-width:740px}.contact-box .eyebrow{color:#9dc9bd}.contact-box h2{color:#f7f5ed;margin-top:18px}.contact-box p{color:#b7c7c4;margin-top:19px;max-width:570px;font-size:15px}
+.contact-mail{display:inline-block;margin-top:29px;color:#f4eee1;font:600 clamp(17px,2.5vw,25px) var(--display);text-decoration:none;border-bottom:1px solid rgba(193,122,80,.75);padding-bottom:7px}
+.contact-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:27px}
+.contact-actions .btn-ghost{border-color:rgba(255,255,255,.28)}
+.contact-meta{display:flex;gap:25px;flex-wrap:wrap;margin-top:39px;color:#91a7a5;font-size:11px}.contact-meta span{display:flex;align-items:center;gap:8px}
+footer{padding-block:28px;border-top:1px solid var(--line)}.footer-in{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.footer-brand{font:700 12px var(--display);color:var(--ink)}.footer-note{font-size:11px;color:var(--muted)}.back-top{font-size:11px;text-decoration:none;color:var(--teal-dark);font-weight:700}
+/* reveal / utilities / dark mode */
+.reveal{opacity:1;transform:none}.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}.js .reveal.visible{opacity:1;transform:none}
+.toast{position:fixed;left:50%;bottom:25px;transform:translate(-50%,20px);background:var(--ink);color:white;padding:11px 17px;border-radius:3px;font:600 12px var(--display);opacity:0;pointer-events:none;transition:.25s;z-index:200;box-shadow:var(--shadow)}.toast.show{opacity:1;transform:translate(-50%,0)}
+body.dark-mode{--paper:#101e25;--paper-2:#192b33;--white:#182a32;--ink:#eaf0eb;--ink-2:#c7d6d1;--text:#c3d0cd;--muted:#91a29f;--line:rgba(221,237,230,.15);--pale-teal:#203c3e;--shadow:0 24px 70px rgba(0,0,0,.23);background:var(--paper)}
+body.dark-mode .nav{background:rgba(16,30,37,.92)}body.dark-mode .brand,body.dark-mode .nav-links a,body.dark-mode .icon-btn{color:#dce8e3}
+body.dark-mode .nav-links a:hover,body.dark-mode .nav-links a.active{color:#9dc9bd}body.dark-mode .brand-mark{background:#d8e8df;color:#102b3a}
+body.dark-mode .stats,body.dark-mode .research-section,body.dark-mode .collab{background:#172a32;border-color:var(--line)}
+body.dark-mode .stat strong,body.dark-mode h2,body.dark-mode h3,body.dark-mode h4,body.dark-mode .fact dd,body.dark-mode .skill{color:var(--ink)}
+body.dark-mode .skill,body.dark-mode .about-aside,body.dark-mode .research-card,body.dark-mode .offer-card{background:#1a3038;border-color:var(--line)}
+body.dark-mode .research-section:after{color:rgba(255,255,255,.025)}body.dark-mode .tag{background:#23413f;color:#a6d2c5}
+body.dark-mode .offer-card ul{color:#9eafac}body.dark-mode .tab{color:#afbfbc;border-color:var(--line)}body.dark-mode .tab[aria-selected="true"]{background:#9dc9bd;color:#102b3a}
+body.dark-mode footer{border-color:var(--line)}body.dark-mode .footer-brand{color:var(--ink)}body.dark-mode .btn-light{color:var(--ink);border-color:var(--line)}
+@media(max-width:960px){.nav-links{gap:14px}.nav-links a{font-size:11px}.hero-inner{gap:28px}.hero-visual{min-height:440px}.label-two{right:-8px}.research-grid{grid-template-columns:1fr 1fr}.research-card:last-child{grid-column:1/-1}.research-card:last-child .research-image{height:250px}}
+@media(max-width:760px){:root{--nav-h:67px}.menu-btn{display:grid}.nav-links{display:none;position:absolute;top:calc(var(--nav-h) - 1px);left:0;right:0;padding:15px var(--pad) 22px;background:var(--paper);border-bottom:1px solid var(--line);box-shadow:0 20px 30px rgba(16,43,58,.08);flex-direction:column;align-items:stretch;gap:0}.nav-links.open{display:flex}.nav-links a{padding:13px 0;border-bottom:1px solid var(--line);font-size:13px}.nav-links a:last-child{border:0}.nav-actions{margin-left:auto}.hero-inner{grid-template-columns:1fr;min-height:0;padding-block:65px 75px}.hero-copy{padding:0}.hero-visual{min-height:390px;grid-row:1}.portrait-frame{width:220px}.orbit{width:330px}.label-one{left:8%;bottom:12%}.label-two{right:6%;top:15%}.molecule{right:6%;bottom:0;width:90px}.hero h1{font-size:clamp(49px,11vw,72px)}.hero-scroll{display:none}.stats-in{grid-template-columns:repeat(3,1fr);gap:25px 16px}.stat:nth-child(4){border-left:0;padding-left:0}.section-head{display:block}.section-lead{margin-top:18px}.about-grid,.toolkit,.collab-grid{grid-template-columns:1fr}.about-aside{max-width:none}.toolkit-intro{max-width:570px}.collab-grid{gap:35px}.offer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.tem-figure img{height:215px}.hero-cta .btn{width:100%;justify-content:center}.research-grid{grid-template-columns:1fr}.research-card:last-child{grid-column:auto}.research-card:last-child .research-image,.research-image{height:210px}.pub-item{grid-template-columns:48px minmax(0,1fr);gap:10px}.pub-link{grid-column:2;justify-self:start;margin-top:2px}.pub-year{font-size:11px}.pub-title{font-size:12.5px}.filter-group{width:100%}.offer-grid{grid-template-columns:1fr}.process{grid-template-columns:1fr}.stats-in{grid-template-columns:repeat(2,1fr)}.stat:nth-child(3){border-left:0;padding-left:0}.stat:nth-child(4){border-left:1px solid rgba(20,46,59,.18);padding-left:19px}.stat:last-child{grid-column:1/-1}.contact-meta{display:grid;gap:10px}.hero-visual{min-height:350px}.portrait-frame{width:190px}.orbit{width:280px}.hero-sub{font-size:15px}.contact-mail{font-size:17px;overflow-wrap:anywhere}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+/* Portfolio enhancements: interactive institutional identities and service reveals */
+.logo-card{padding:0;gap:0;min-height:190px;background:var(--paper)}
+.logo-select{width:100%;height:100%;min-height:150px;border:0;background:transparent;color:var(--ink);cursor:pointer;padding:18px 14px 10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font:inherit}
+.logo-select:focus-visible{outline:3px solid var(--teal);outline-offset:-4px}
+.logo-frame{height:82px;width:100%;display:flex;align-items:center;justify-content:center;color:var(--logo-accent);filter:grayscale(1);opacity:.34;transition:filter .3s,opacity .3s,transform .3s}
+.logo-frame svg{width:min(100%,210px);height:78px}
+.logo-card.is-selected .logo-frame{filter:none;opacity:1;transform:scale(1.035)}
+.logo-card.is-selected{border-color:var(--logo-accent);box-shadow:0 12px 32px rgba(16,43,58,.13)}
+.logo-card strong{font-size:12px;color:var(--ink)}
+.logo-card small{font-size:10px;color:var(--muted);margin-top:-7px}
+.logo-hint{font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:-5px}
+.institution-link{font-size:10px;font-weight:700;padding:10px;border-top:1px solid var(--line);width:100%;text-align:center;color:var(--teal-dark)}
+.teach-visual{height:180px;background:#eaf0f1}
+.teach-visual img{display:block;width:100%;height:100%;object-fit:cover}
+.service-toggle{display:flex;justify-content:space-between;align-items:center;width:100%;margin-top:18px;padding:11px 0 0;border:0;border-top:1px solid var(--line);background:transparent;color:var(--teal-dark);font:700 11px var(--display);text-align:left;cursor:pointer}
+.service-toggle span{font-size:19px;line-height:1;transition:transform .25s}
+.offer-card.service-open .service-toggle span{transform:rotate(45deg)}
+.service-detail{margin-top:13px;animation:fadeUp .3s ease}
+.service-detail[hidden]{display:none}
+.service-detail img{display:block;width:100%;height:165px;object-fit:cover;border-radius:4px;border:1px solid var(--line)}
+.service-detail-caption{font-size:10px!important;color:var(--muted);line-height:1.5;margin-top:8px!important}
+@media(max-width:560px){.teach-visual{height:165px}.service-detail img{height:190px}}
+
+</style>
+<style>
+/* ===== animated hero : porous carbocatalyst capturing pollutants ===== */
+.hero{isolation:isolate}
+.hero:after{opacity:.05}
+.hero-media{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none}
+.hero-drift{position:absolute;inset:-2%;animation:heroDrift 30s ease-in-out infinite alternate;will-change:transform}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 48%}
+.hero-fx{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hero-scrim{position:absolute;inset:0;background:
+  linear-gradient(100deg,rgba(9,28,40,.95) 0%,rgba(10,30,43,.88) 26%,rgba(11,34,48,.52) 52%,rgba(11,34,48,.34) 74%,rgba(9,28,40,.56) 100%),
+  linear-gradient(to top,rgba(7,22,32,.80),rgba(7,22,32,.10) 38%,transparent 62%)}
+.hero-vignette{position:absolute;inset:0;background:radial-gradient(ellipse at 62% 46%,transparent 24%,rgba(6,20,30,.40) 78%)}
+@keyframes heroDrift{from{transform:scale(1.03) translate3d(0,0,0)}to{transform:scale(1.09) translate3d(-1.4%,-1%,0)}}
+.hero-inner{position:relative;z-index:2}
+.hero-caption{position:absolute;left:var(--pad);bottom:20px;z-index:3;display:flex;align-items:center;gap:10px;
+  color:#8fb3b4;font:600 9.5px/1.4 var(--display);letter-spacing:.17em;text-transform:uppercase;max-width:62%}
+.hero-caption i{width:7px;height:7px;border-radius:50%;background:#55c7b0;flex:none;
+  box-shadow:0 0 0 0 rgba(85,199,176,.55);animation:capPulse 2.6s ease-out infinite}
+@keyframes capPulse{0%{box-shadow:0 0 0 0 rgba(85,199,176,.55)}70%{box-shadow:0 0 0 11px rgba(85,199,176,0)}100%{box-shadow:0 0 0 0 rgba(85,199,176,0)}}
+.portrait-frame{box-shadow:0 26px 60px rgba(4,16,24,.55)}
+.hero h1,.hero-sub{text-shadow:0 2px 22px rgba(5,18,28,.55)}
+@media(max-width:760px){
+  .hero-bg{object-position:64% 44%}
+  .hero-scrim{background:linear-gradient(to bottom,rgba(9,28,40,.72) 0%,rgba(10,30,43,.86) 48%,rgba(9,28,40,.95) 100%)}
+  .hero-caption{display:none}
+}
+@media(prefers-reduced-motion:reduce){.hero-drift{animation:none}.hero-caption i{animation:none}}
+</style>
+<style>
+.jcovers{display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px;margin:0 0 30px}
+.jcovers img{width:84px;height:auto;border-radius:3px;box-shadow:0 4px 14px rgba(16,43,58,.22);
+  transition:transform .25s ease,box-shadow .25s ease}
+.jcovers img:hover{transform:translateY(-5px);box-shadow:0 12px 26px rgba(16,43,58,.3)}
+.jcovers-note{flex:1 1 220px;min-width:200px;margin:0 0 4px;font-size:12.5px;line-height:1.6;color:#5d7079}
+@media(max-width:560px){.jcovers img{width:62px}}
+</style><style>
+/* ---- MSCA seal: banner on top, score below ---- */
+.seal-card{aspect-ratio:auto;min-height:0;overflow:hidden;background:#fff}
+.seal-card .seal-plate{display:block;width:100%;height:auto}
+.seal-card img.seal-banner{display:block;width:100%;height:auto;max-width:100%;object-fit:contain}
+.seal-body{padding:26px 24px 28px;text-align:center}
+.seal-kicker{display:block;font:700 9.5px var(--display);letter-spacing:.2em;text-transform:uppercase;color:#81165a}
+.seal-score{display:block;margin-top:6px;font:800 clamp(44px,6vw,58px)/1 var(--display);color:#81165a;letter-spacing:-.03em}
+.seal-score i{font-style:normal;font-size:.5em;vertical-align:super;margin-left:3px;letter-spacing:0}
+.seal-meta{display:block;margin-top:12px;font-size:12.5px;line-height:1.55;color:#5d7079}
+.seal-cta{display:inline-block;margin-top:17px;font-size:12.5px;color:#81165a;text-decoration:none;
+  border-bottom:1px solid rgba(129,22,90,.35);padding-bottom:2px;transition:border-color .18s}
+.seal-cta:hover{border-color:#81165a}
+
+/* ---- accredited stamp beside the collaboration note ---- */
+.network-foot{display:flex;align-items:center;gap:24px;margin-top:10px;flex-wrap:wrap}
+.accred-stamp{flex:none;display:flex;align-items:center;gap:15px;margin:0;padding:13px 21px 13px 14px;
+  border:1px solid rgba(31,122,61,.22);border-radius:12px;background:linear-gradient(180deg,#f6fbf7,#fff)}
+.accred-stamp img{width:60px;height:60px;transform:rotate(-8deg);filter:drop-shadow(0 2px 5px rgba(31,122,61,.22))}
+.accred-stamp figcaption{font:700 13px/1.3 var(--display);color:#1f7a3d}
+.accred-stamp figcaption small{display:block;margin-top:4px;font-weight:500;font-size:11.5px;color:#5d7079}
+.network-foot .network-note{flex:1 1 300px;margin:0}
+
+/* ---- expertise tab figures ---- */
+.tem-figure img{width:100%;height:auto;border-radius:10px;background:#fff}
+.tem-portrait a{display:block}
+.tem-portrait img{max-height:370px;width:auto;margin:0 auto;object-fit:contain}
+@media(max-width:760px){.tem-portrait img{max-height:290px}.accred-stamp img{width:50px;height:50px}}
+</style><style>
+/* doctoral defence card in the About aside */
+.phd-card{position:relative;margin:0 0 24px;border-radius:10px;overflow:hidden;
+  box-shadow:0 20px 44px rgba(16,43,58,.20);isolation:isolate}
+.phd-card img{display:block;width:100%;height:auto;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.phd-card:hover img{transform:scale(1.035)}
+.phd-card figcaption{position:absolute;inset:auto 0 0 0;padding:72px 20px 19px;color:#f3f7f6;
+  background:linear-gradient(to top,rgba(9,26,35,.95) 26%,rgba(9,26,35,.74) 56%,rgba(9,26,35,0) 100%)}
+.phd-kicker{display:block;font:700 8.5px var(--display);letter-spacing:.18em;text-transform:uppercase;color:#d8ad8d}
+.phd-kicker:before{content:"";display:block;width:30px;height:2px;background:var(--copper);margin-bottom:11px}
+.phd-card figcaption strong{display:block;margin-top:9px;font:600 21px/1.14 var(--serif);color:#fff;letter-spacing:-.01em}
+.phd-sub{display:block;margin-top:5px;font-size:12px;line-height:1.45;color:#c3d2d0;font-style:italic}
+@media(max-width:760px){.phd-card{max-width:360px}.phd-card figcaption strong{font-size:19px}}
+</style><meta name="author" content="Hamid Zouggari">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta property="og:site_name" content="Dr. Hamid Zouggari">
+<meta property="og:locale" content="en">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dr. Hamid Zouggari | Materials Chemistry &amp; Water Remediation">
+<meta name="twitter:description" content="PhD in physical and analytical chemistry. Advanced oxidation, photocatalysis, adsorption and electrocatalysis. Available for scientific editing, review and data analysis.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "#hamid-zouggari",
+      "name": "Hamid Zouggari",
+      "givenName": "Hamid",
+      "familyName": "Zouggari",
+      "honorificPrefix": "Dr.",
+      "jobTitle": "Researcher in Physical and Analytical Chemistry",
+      "description": "PhD in physical and analytical chemistry working on functional materials for water treatment: advanced oxidation processes, photocatalysis, adsorption and electrocatalysis.",
+      "email": "mailto:hamid.zouggari@edu.uiz.ac.ma",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Ibn Zohr University",
+        "address": { "@type": "PostalAddress", "addressLocality": "Agadir", "addressCountry": "MA" }
+      },
+      "worksFor": {
+        "@type": "ResearchOrganization",
+        "name": "Laboratory of Materials and Environment (LME), Ibn Zohr University"
+      },
+      "address": { "@type": "PostalAddress", "addressLocality": "Agadir", "addressCountry": "MA" },
+      "knowsLanguage": ["English", "French", "Arabic"],
+      "knowsAbout": [
+        "Water treatment", "Wastewater treatment", "Advanced oxidation processes",
+        "Photocatalysis", "Adsorption", "Electrocatalysis", "Sonochemistry",
+        "Conducting polymers", "Polyaniline", "Polypyrrole", "Biochar",
+        "Peroxymonosulfate activation", "XPS analysis", "Electrochemical impedance spectroscopy",
+        "Density functional theory", "Design of experiments", "Response surface methodology",
+        "Scientific editing", "Peer review", "Graphical abstracts"
+      ],
+      "sameAs": [
+        "https://scholar.google.com/citations?user=4faWDJEAAAAJ",
+        "https://www.linkedin.com/in/hamid-zouggari-6286281ba/"
+      ]
+    },
+    {
+      "@type": "ProfessionalService",
+      "name": "Dr. Hamid Zouggari \u2014 scientific consulting",
+      "description": "Scientific editing, pre-submission peer review, experimental design, data analysis, figures and graphical abstracts, and process consulting for chemistry, materials and environmental science.",
+      "provider": { "@id": "#hamid-zouggari" },
+      "areaServed": "Worldwide",
+      "availableLanguage": ["English", "French", "Arabic"],
+      "knowsAbout": ["Scientific editing", "Peer review", "Experimental design", "Data analysis", "Water treatment consulting"]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<nav class="nav" aria-label="Main navigation">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="Hamid Zouggari home"><span class="brand-mark">HZ.</span><span class="brand-text">Hamid Zouggari, PhD<span>Materials chemistry · Water treatment</span></span></a>
+    <div class="nav-links" id="navLinks">
+      <a href="#about">About</a><a href="#research">Research</a><a href="#expertise">Expertise</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#collaborations">Global network</a><a href="#recognition">Recognition</a><a href="#services">Services</a>
+    </div>
+    <div class="nav-actions">
+      <a class="icon-btn nav-social" href="https://www.linkedin.com/in/hamid-zouggari-6286281ba/" target="_blank" rel="noopener noreferrer" aria-label="Open Hamid Zouggari's LinkedIn profile" title="LinkedIn profile">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.2 3.6A2.1 2.1 0 1 1 5.2 7.8a2.1 2.1 0 0 1 0-4.2ZM3.5 9.3h3.4v11.2H3.5V9.3Zm5.5 0h3.3v1.5h.05c.46-.87 1.58-1.78 3.25-1.78 3.47 0 4.11 2.28 4.11 5.24v6.24h-3.43v-5.53c0-1.32-.02-3.02-1.84-3.02-1.84 0-2.12 1.44-2.12 2.93v5.62H9V9.3Z"/></svg>
+      </a>
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle light and dark theme" title="Toggle theme"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg></button>
+      <button class="icon-btn menu-btn" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</nav>
+<main>
+<header class="hero" id="top">
+  <div class="hero-media" aria-hidden="true">
+    <div class="hero-drift">
+      <img class="hero-bg" src="assets/hero-capture.jpg" alt="">
+      <canvas class="hero-fx"></canvas>
+    </div>
+    <div class="hero-scrim"></div>
+    <div class="hero-vignette"></div>
+  </div>
+  <div class="hero-inner wrap">
+    <div class="hero-copy">
+      <span class="eyebrow">Researcher · Physical &amp; Analytical Chemistry</span>
+      <h1>Better water,<br><em>by design.</em></h1>
+      <p class="hero-sub">I investigate how functional materials can capture, transform and remove pollutants from water — connecting materials chemistry, catalytic processes and analytical evidence.</p>
+      <p class="hero-role">PhD · Ibn Zohr University · Agadir, Morocco</p>
+      <div class="hero-cta"><a class="btn" href="#research">Explore my research <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a class="btn btn-ghost cv-hero-btn" href="assets/Hamid_Zouggari_Academic_CV_Public.pdf" download="Hamid_Zouggari_Academic_CV.pdf"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg>Download CV</a><a class="btn btn-ghost" href="#contact">Let's collaborate</a></div>
+      <div class="hero-note">From material design to measurable water-treatment performance</div>
+    </div>
+    <div class="hero-visual" aria-label="Portrait of Dr. Hamid Zouggari">
+      <div class="orbit"><span class="orbit-dot"></span></div>
+      <div class="portrait-frame"><img src="assets/portrait.jpg" alt="Portrait of Dr. Hamid Zouggari"></div>
+      <div class="visual-label label-one"><small>Research focus</small><strong>Materials × Water</strong></div>
+      <div class="visual-label label-two"><small>Core discipline</small><strong>Applied chemistry</strong></div>
+      <div class="molecule" aria-hidden="true"><svg viewBox="0 0 120 120" fill="none"><g stroke="#9dc9bd" stroke-width="1.2" opacity=".75"><path d="M60 60 28 34 82 22 96 77 60 60 31 91 96 77"/><circle cx="60" cy="60" r="7" fill="#c17a50" stroke="none"/><circle cx="28" cy="34" r="5" fill="#9dc9bd"/><circle cx="82" cy="22" r="4" fill="#c17a50"/><circle cx="96" cy="77" r="5" fill="#9dc9bd"/><circle cx="31" cy="91" r="4" fill="#c17a50"/></g></svg></div>
+    </div>
+    <div class="hero-caption"><i></i>Porous carbocatalyst capturing sulfamethoxazole and Cr(VI) from water</div>
+    <div class="hero-scroll">Scroll to explore</div>
+  </div>
+</header>
+<section class="stats" aria-label="Research metrics"><div class="stats-in wrap">
+  <div class="stat"><strong data-count="17">17</strong><span>Peer-reviewed publications</span></div>
+  <div class="stat"><strong data-count="11">11</strong><span>Q1 journal papers</span></div>
+  <div class="stat"><strong data-count="9">9</strong><span>h-index</span></div>
+  <div class="stat"><strong data-count="220">220</strong><span>Citations</span></div>
+  <div class="stat"><strong data-count="8">8</strong><span>Journals refereed</span></div>
+</div></section>
+<section class="section wrap" id="about">
+  <div class="about-grid">
+    <div class="about-copy reveal"><span class="eyebrow">A little about my work</span><h2>Curiosity, evidence<br>and cleaner water.</h2>
+      <p class="intro">My research sits at the intersection of functional materials, analytical chemistry and environmental remediation.</p>
+      <p>I completed my PhD in physical and analytical chemistry at Ibn Zohr University in Agadir in July 2025, with the highest distinction and the congratulations of the jury. My thesis addressed the removal of organic pollutants and heavy metals from water using conducting polymers, spinel oxides and biochar derived from agricultural waste.</p>
+      <p>My approach connects synthesis and characterisation with kinetics, mechanistic investigation and careful analytical validation. I am interested in understanding not only whether a treatment works, but what happens at the material–pollutant interface and how reliably the process can be repeated.</p>
+      <p>I have collaborated with research groups in Spain, China, Saudi Arabia and Morocco, reviewed for eight journals, and presented at thirteen international conferences. I hold a Marie Skłodowska-Curie Seal of Excellence scored at 89.6%.</p>
+    </div>
+    <aside class="about-aside reveal" aria-label="Academic profile facts">
+      <figure class="phd-card">
+        <img src="assets/phd-defence.jpg" alt="Dr. Hamid Zouggari at his doctoral thesis defence" loading="lazy">
+        <figcaption>
+          <span class="phd-kicker">Doctoral defence &middot; July 2025</span>
+          <strong>Highest distinction</strong>
+          <span class="phd-sub">with the congratulations of the jury</span>
+        </figcaption>
+      </figure>
+      <dl>
+        <div class="fact"><dt>Doctorate</dt><dd>Ibn Zohr University, Agadir · July 2025<br>Highest distinction; congratulations of the jury</dd></div>
+        <div class="fact"><dt>Research team</dt><dd>Laboratory of Materials &amp; Environment (LME)</dd></div>
+        <div class="fact"><dt>Author roles</dt><dd>7 first-author · 6 co-corresponding</dd></div>
+        <div class="fact"><dt>Languages</dt><dd>English · French · Arabic</dd></div>
+        <div class="fact"><dt>Based in</dt><dd>Agadir, Morocco · Open to international research collaboration</dd></div>
+      </dl>
+    </aside>
+  </div>
+</section>
+<section class="section research-section" id="research">
+  <div class="wrap">
+    <div class="section-head reveal"><div><span class="eyebrow">Research directions</span><h2>Three connected<br>research themes.</h2></div><p class="section-lead">My work combines the design of functional materials with advanced treatment processes and analytical methods that help explain performance.</p></div>
+    <div class="research-grid">
+      <article class="research-card reveal">
+        <div class="research-image"><span class="card-index">01 / 03</span><img src="assets/fig-ga.jpg" alt="Graphical abstract of alginate-immobilised biochar and titanium dioxide beads for pollutant degradation" loading="lazy"></div>
+        <div class="research-body"><span class="research-kicker">Water remediation</span><h3>Advanced oxidation &amp; photocatalysis</h3><p>Developing catalysts that generate reactive species under light or through peroxymonosulfate activation, with an emphasis on pollutant degradation, mineralisation and catalyst recovery.</p><div class="tag-row"><span class="tag">Visible-light systems</span><span class="tag">PMS activation</span><span class="tag">Biochar composites</span></div></div>
+        <button class="expand-btn" aria-expanded="false">Explore methods <span>+</span></button><div class="card-more"><div><p>Fenton and photo-Fenton chemistry · PMS/persulfate activation · sonochemistry · radical scavenging · TOC, HPLC and LC–MS analysis · catalyst reuse protocols. Recent work immobilised biochar–TiO₂ composites in alginate beads and reported 90.6% degradation of an antibiotic over six consecutive cycles.</p></div></div>
+      </article>
+      <article class="research-card reveal">
+        <div class="research-image"><span class="card-index">02 / 03</span><img src="assets/fig-tem.jpg" alt="TEM, HRTEM and elemental mapping of a composite catalyst" loading="lazy"></div>
+        <div class="research-body"><span class="research-kicker">Functional materials</span><h3>Materials design &amp; characterisation</h3><p>Designing polymer–oxide and carbon-based composites, then examining their structure, morphology, surface chemistry and interfacial interactions through complementary techniques.</p><div class="tag-row"><span class="tag">Conducting polymers</span><span class="tag">Spinel oxides</span><span class="tag">Carbon materials</span></div></div>
+        <button class="expand-btn" aria-expanded="false">Explore methods <span>+</span></button><div class="card-more"><div><p>TEM and HRTEM · SAED indexing · STEM-EDS mapping · XRD · XPS deconvolution · BET surface area · FTIR and Raman spectroscopy. The aim is to connect structural evidence with the chemistry and performance of the material.</p></div></div>
+      </article>
+      <article class="research-card reveal">
+        <div class="research-image"><span class="card-index">03 / 03</span><img src="assets/fig-dft.jpg" alt="Computational chemistry results including density of states and free-energy diagrams" loading="lazy"></div>
+        <div class="research-body"><span class="research-kicker">Mechanistic understanding</span><h3>Electrocatalysis &amp; computational chemistry</h3><p>Using computational tools to interpret experimental trends and develop mechanistic explanations that remain consistent with measured electrochemical behaviour.</p><div class="tag-row"><span class="tag">DFT</span><span class="tag">Monte Carlo</span><span class="tag">Electrochemistry</span></div></div>
+        <button class="expand-btn" aria-expanded="false">Explore methods <span>+</span></button><div class="card-more"><div><p>Density of states · optimised surface structures · free-energy diagrams · Monte Carlo simulations · EIS fitting · Mott–Schottky analysis. Calculations are used to interpret and support experimental observations, not to replace them.</p></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="section wrap" id="expertise">
+  <div class="toolkit">
+    <div class="toolkit-intro reveal"><span class="eyebrow">Research toolkit</span><h2>Tools for asking<br>better questions.</h2><p>My technical experience spans the preparation of functional materials, their physicochemical characterisation and the analysis of treatment performance.</p></div>
+    <div class="toolkit-content reveal">
+      <div class="tabs" role="tablist" aria-label="Technical expertise">
+        <button class="tab" role="tab" aria-selected="true" aria-controls="panel-characterisation" id="tab-characterisation">Characterisation</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="panel-materials" id="tab-materials">Materials</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="panel-analysis" id="tab-analysis">Analysis &amp; modelling</button>
+      </div>
+      <div class="tab-panel" id="panel-characterisation" role="tabpanel" aria-labelledby="tab-characterisation">
+        <div class="characterization-layout">
+          <div class="characterization-skills"><h3>Understanding structure and surface chemistry</h3><div class="skill-list"><span class="skill">XRD</span><span class="skill">SEM / FESEM</span><span class="skill">TEM / HRTEM</span><span class="skill">EDS / elemental mapping</span><span class="skill">XPS</span><span class="skill">FTIR</span><span class="skill">Raman</span><span class="skill">BET</span><span class="skill">TGA–DTA</span><span class="skill">DRS</span><span class="skill">EPR</span><span class="skill">Photoluminescence</span></div></div>
+          <figure class="tem-figure tem-portrait"><a href="https://www.uni-muenster.de/MNF/equipment/metrology.html" target="_blank" rel="noopener noreferrer"><img src="assets/tem-setup.jpg" alt="FEI TITAN Themis G3 transmission electron microscope in a laboratory" loading="lazy"></a><figcaption class="tem-caption"><strong>Transmission electron microscopy</strong><span>FEI TITAN Themis G3 &middot; illustrative instrument image, not the author’s equipment</span><small>Photo: Jonas Schütte / MNF, University of Münster &middot; <a href="https://www.uni-muenster.de/MNF/equipment/metrology.html" target="_blank" rel="noopener noreferrer">Image source</a></small></figcaption></figure>
+        </div>
+      </div>
+      <div class="tab-panel" id="panel-materials" role="tabpanel" aria-labelledby="tab-materials" hidden><div class="characterization-layout"><div class="characterization-skills"><h3>Building hybrid and composite materials</h3><div class="skill-list"><span class="skill">Polyaniline (PANI)</span><span class="skill">Polypyrrole (PPy)</span><span class="skill">Graphitic carbon nitride</span><span class="skill">Spinel oxides</span><span class="skill">Bimetallic oxides</span><span class="skill">Biochar &amp; hydrochar</span><span class="skill">Alginate composites</span><span class="skill">Polymer-coated materials</span><span class="skill">Adsorbents &amp; photocatalysts</span></div></div><figure class="tem-figure"><img src="assets/fig-carbocat.jpg" alt="Graphical abstract of a polypyrrole-coated biochar carbocatalyst bearing silver and copper, activating peroxymonosulfate against Cr(VI) and sulfamethoxazole" loading="lazy"><figcaption class="tem-caption"><strong>Hybrid carbocatalyst design</strong><span>Polypyrrole-coated biochar with Ag and Cu, activating PMS against Cr(VI) and sulfamethoxazole</span><small>From my own work</small></figcaption></figure></div></div>
+      <div class="tab-panel" id="panel-analysis" role="tabpanel" aria-labelledby="tab-analysis" hidden><div class="characterization-layout"><div class="characterization-skills"><h3>Quantifying performance and testing mechanisms</h3><div class="skill-list"><span class="skill">HPLC / LC–MS</span><span class="skill">ICP</span><span class="skill">TOC</span><span class="skill">Adsorption isotherms</span><span class="skill">Kinetic modelling</span><span class="skill">RSM–BBD</span><span class="skill">ANOVA</span><span class="skill">DFT</span><span class="skill">Monte Carlo</span><span class="skill">EIS</span><span class="skill">Mott–Schottky</span></div></div><figure class="tem-figure"><img src="assets/fig-dft.jpg" alt="Density functional theory results: density of states, optimised slab structures, hydrogen-evolution free-energy diagram and reaction pathway barriers" loading="lazy"><figcaption class="tem-caption"><strong>Modelling that matches the measurement</strong><span>Density of states, optimised structures and free-energy diagrams supporting the measured trend</span><small>From my own published work</small></figcaption></figure></div></div>
+    </div>
+  </div>
+</section>
+<section class="section publications" id="publications">
+  <div class="wrap">
+    <div class="section-head reveal"><div><span class="eyebrow">Selected scientific output</span><h2>Research that moves<br>the conversation forward.</h2></div><p class="section-lead">A selection of peer-reviewed articles and review work. Use the search and year filters to explore the list.</p></div>
+    <div class="jcovers reveal" aria-label="Journals published in">
+      <img src="assets/cover-jec.jpg" loading="lazy" alt="Journal of Energy Chemistry">
+      <img src="assets/cover-cej.jpg" loading="lazy" alt="Chemical Engineering Journal">
+      <img src="assets/cover-jcis.jpg" loading="lazy" alt="Journal of Colloid and Interface Science">
+      <img src="assets/cover-apsusc.jpg" loading="lazy" alt="Applied Surface Science">
+      <img src="assets/cover-molliq.jpg" loading="lazy" alt="Journal of Molecular Liquids">
+      <img src="assets/cover-carbonlett.jpg" loading="lazy" alt="Carbon Letters">
+      <p class="jcovers-note">Eleven of seventeen papers sit in Q1 journals &middot; 220 citations &middot; h-index 9</p>
+    </div>
+    <div class="pub-toolbar reveal"><label class="search-wrap"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg><input class="pub-search" id="pubSearch" type="search" placeholder="Search by topic, journal or year…" aria-label="Search publications"></label><div class="filter-group" aria-label="Filter publications by year"><button class="filter-btn" data-year="all" aria-pressed="true">All</button><button class="filter-btn" data-year="2026" aria-pressed="false">2026</button><button class="filter-btn" data-year="2025" aria-pressed="false">2025</button><button class="filter-btn" data-year="2024" aria-pressed="false">2024</button><button class="filter-btn" data-year="2023" aria-pressed="false">2023</button></div></div>
+    <div class="pub-list" id="pubList">
+      <article class="pub-item" data-year="2026" data-search="journal of energy chemistry hydroxyl-mediated hydrogen spillover spatially decoupled co(oh)2 mo2c electrocatalyst"><div class="pub-year">2026</div><div><div class="pub-title">Hydroxyl-mediated hydrogen spillover across a spatially decoupled Co(OH)₂@Mo₂C tandem electrocatalyst</div><div class="pub-journal">Journal of Energy Chemistry · Impact factor 15.6</div><div class="pub-tags"><span class="pub-badge">Q1</span></div></div><a class="pub-link" href="https://doi.org/10.1016/j.jechem.2026.08.011" target="_blank" rel="noopener">View DOI ↗</a></article>
+      <article class="pub-item" data-year="2026" data-search="chemical engineering journal pms activation alginate cross-linked tio2 hybridised peanut-shell biochar visible light"><div class="pub-year">2026</div><div><div class="pub-title">PMS activation via alginate cross-linked TiO₂ hybridised peanut-shell biochar under visible light</div><div class="pub-journal">Chemical Engineering Journal · Impact factor 12.5</div><div class="pub-tags"><span class="pub-badge">Q1</span></div></div><a class="pub-link" href="https://doi.org/10.1016/j.cej.2026.173054" target="_blank" rel="noopener">View DOI ↗</a></article>
+      <article class="pub-item" data-year="2026" data-search="journal of colloid and interface science alginate encapsulated co3o4 g-c3n4 bi2o3 beads peroxymonosulfate photoactivation real water matrix"><div class="pub-year">2026</div><div><div class="pub-title">Alginate-encapsulated Co₃O₄–g-C₃N₄–Bi₂O₃ beads for peroxymonosulfate photoactivation in a real water matrix</div><div class="pub-journal">Journal of Colloid and Interface Science · Impact factor 9.6</div><div class="pub-tags"><span class="pub-badge">Q1</span></div></div><a class="pub-link" href="https://doi.org/10.1016/j.jcis.2026.141614" target="_blank" rel="noopener">View DOI ↗</a></article>
+      <article class="pub-item" data-year="2025" data-search="applied surface science polypyrrole coated znco2o4 spinel nanostructures cr vi adsorption wastewater"><div class="pub-year">2025</div><div><div class="pub-title">Polypyrrole-coated ZnCo₂O₄ spinel nanostructures for Cr(VI) adsorption from wastewater</div><div class="pub-journal">Applied Surface Science · Impact factor 6.6</div><div class="pub-tags"><span class="pub-badge">Q1</span></div></div><a class="pub-link" href="https://doi.org/10.1016/j.apsusc.2025.162407" target="_blank" rel="noopener">View DOI ↗</a></article>
+      <article class="pub-item" data-year="2025" data-search="journal of industrial and engineering chemistry polypyrrole coated zinc cobaltite nanorods orange g rsm optimisation"><div class="pub-year">2025</div><div><div class="pub-title">Polypyrrole-coated zinc cobaltite nanorods for Orange G removal, with RSM optimisation</div><div class="pub-journal">Journal of Industrial and Engineering Chemistry · Impact factor 6.0</div><div class="pub-tags"><span class="pub-badge">Q1</span></div></div><a class="pub-link" href="https://doi.org/10.1016/j.jiec.2025.03.015" target="_blank" rel="noopener">View DOI ↗</a></article>
+      <article class="pub-item" data-year="2024" data-search="journal of molecular liquids cysteine polypyrrole ag3po4 nanocomposite hazardous cr vi removal"><div class="pub-year">2024</div><div><div class="pub-title">Cysteine-polypyrrole@Ag₃PO₄ nanocomposite for hazardous Cr(VI) removal</div><div class="pub-journal">Journal of Molecular Liquids · Impact factor 5.3</div><div class="pub-tags"><span class="pub-badge">Q1</span></div></div><a class="pub-link" href="https://doi.org/10.1016/j.molliq.2024.126519" target="_blank" rel="noopener">View DOI ↗</a></article>
+      <article class="pub-item" data-year="2023" data-search="carbon letters arginine polyaniline g-c3n4 orange g dye water"><div class="pub-year">2023</div><div><div class="pub-title">Arginine-polyaniline@g-C₃N₄ for outstanding retention of Orange G dye from water</div><div class="pub-journal">Carbon Letters</div><div class="pub-tags"><span class="pub-badge">Q1</span></div></div><a class="pub-link" href="https://doi.org/10.1007/s42823-023-00513-3" target="_blank" rel="noopener">View DOI ↗</a></article>
+      <article class="pub-item" data-year="" data-search="two critical reviews first author under review rsc advances"><div class="pub-year">In review</div><div><div class="pub-title">Two critical reviews</div><div class="pub-journal">First author · Under review at RSC Advances</div><div class="pub-tags"><span class="pub-badge">In review</span></div></div><span class="pub-link" aria-label="Manuscripts under review">In review</span></article>
+    </div>
+    <p class="pub-empty" id="pubEmpty">No publications match this search. Try another keyword or year.</p>
+    <p class="scholar-line">Full publication list and citation profile: <a href="https://scholar.google.com/citations?user=4faWDJEAAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a> · Indexed in Scopus and Web of Science · Referee for eight Elsevier and Springer Nature journals.</p>
+  </div>
+</section>
+<section class="section wrap" id="teaching">
+  <div class="section-head reveal"><div><span class="eyebrow">Teaching &amp; academic practice</span><h2>Sharing the tools<br>of scientific thinking.</h2></div><p class="section-lead">Course preparation and laboratory supervision at undergraduate and Master's level, grounded in practical analytical and physical chemistry.</p></div>
+  <div class="offer-grid">
+    <article class="offer-card teaching-card reveal">
+      <div class="teach-visual"><img src="assets/teaching-classroom.jpg" alt="Chemistry teaching and molecular concepts" loading="lazy"></div>
+      <div class="offer-content"><span class="offer-num">01 / TEACHING</span><h3>Course preparation</h3><p>Lectures and tutorial material developed from the ground up, including worked problems and exercise sheets.</p><ul><li>Lecture notes and slides</li><li>Tutorial sheets with worked solutions</li><li>Assessment and exam questions</li><li>Reading lists</li></ul></div>
+    </article>
+    <article class="offer-card teaching-card reveal">
+      <div class="teach-visual"><img src="assets/teaching-laboratory.jpg" alt="Chemistry laboratory practical work" loading="lazy"></div>
+      <div class="offer-content"><span class="offer-num">02 / LABORATORY</span><h3>Practical laboratory support</h3><p>Designing and supervising practical sessions, from experimental protocols to data treatment and reporting.</p><ul><li>Experimental protocols</li><li>Instrument setup and safety briefing</li><li>Bench-session supervision</li><li>Data treatment and report templates</li></ul></div>
+    </article>
+    <article class="offer-card teaching-card reveal">
+      <div class="teach-visual"><img src="assets/teaching-instrumentation.jpg" alt="Analytical chemistry instrumentation and sample analysis" loading="lazy"></div>
+      <div class="offer-content"><span class="offer-num">03 / SUBJECT AREAS</span><h3>Physical &amp; analytical chemistry</h3><p>Teaching subjects connected to the methods used in my own research.</p><ul><li>Surface chemistry</li><li>Electrochemistry and catalysis</li><li>Adsorption phenomena</li><li>Analytical chemistry and extraction</li></ul></div>
+    </article>
+  </div>
+  <p class="muted" style="font-size:13px;margin-top:25px;max-width:850px">Most recently I prepared and delivered the adsorption-phenomena part of a Master's module on complexation in analytical chemistry and extraction methods, covering lectures, tutorials and laboratory sessions.</p>
+</section>
+<section class="section collaboration-network" id="collaborations">
+  <div class="wrap">
+    <div class="network-intro reveal"><span class="eyebrow">International research network</span><h2>Science grows through<br>shared perspectives.</h2><p>My research collaborations have connected me with scientists affiliated with universities and research centres in Spain, Saudi Arabia and China. These collaborative efforts have contributed to co-authored research published in high-ranking Q1 journals.</p></div>
+    <div class="logo-grid" aria-label="Institutions represented in research collaborations"><div class="logo-card reveal" style="--logo-accent:#7a1838">
+      <button class="logo-select" type="button" aria-pressed="false" aria-label="Highlight Universidade de Vigo">
+        <span class="logo-frame"><img src="assets/logo-uvigo.png" alt="Universidade de Vigo logo" loading="lazy"></span><strong>Universidade de Vigo</strong><small>Spain · University</small>
+        <span class="logo-hint">Select to highlight</span>
+      </button>
+      <a class="institution-link" href="https://www.uvigo.gal/en" target="_blank" rel="noopener noreferrer">Visit institution ↗</a>
+    </div>
+<div class="logo-card reveal" style="--logo-accent:#247a72">
+      <button class="logo-select" type="button" aria-pressed="false" aria-label="Highlight CINTECX">
+        <span class="logo-frame"><img class="cintecx-logo" src="assets/logo-cintecx.png" alt="CINTECX, Universidade de Vigo logo" loading="lazy"></span><strong>CINTECX</strong><small>Spain · Research centre</small>
+        <span class="logo-hint">Select to highlight</span>
+      </button>
+      <a class="institution-link" href="https://cintecx.uvigo.es/en/cintecx/about-us/" target="_blank" rel="noopener noreferrer">Visit institution ↗</a>
+    </div>
+<div class="logo-card reveal" style="--logo-accent:#1d4e83">
+      <button class="logo-select" type="button" aria-pressed="false" aria-label="Highlight Alfaisal University">
+        <span class="logo-frame"><img class="alfaisal-logo" src="assets/logo-alfaisal.png" alt="Alfaisal University logo" loading="lazy"></span><strong>Alfaisal University</strong><small>Saudi Arabia · University</small>
+        <span class="logo-hint">Select to highlight</span>
+      </button>
+      <a class="institution-link" href="https://www.alfaisal.edu/" target="_blank" rel="noopener noreferrer">Visit institution ↗</a>
+    </div>
+<div class="logo-card reveal" style="--logo-accent:#a51d2d">
+      <button class="logo-select" type="button" aria-pressed="false" aria-label="Highlight Henan University">
+        <span class="logo-frame"><img class="henu-logo" src="assets/logo-henan.png" alt="Henan University of Science and Technology logo" loading="lazy"></span><strong>Henan University</strong><small>China · University</small>
+        <span class="logo-hint">Select to highlight</span>
+      </button>
+      <a class="institution-link" href="https://www.henu.edu.cn/" target="_blank" rel="noopener noreferrer">Visit institution ↗</a>
+    </div>
+<div class="logo-card reveal" style="--logo-accent:#8a6b25">
+      <button class="logo-select" type="button" aria-pressed="false" aria-label="Highlight Universidad de Cádiz">
+        <span class="logo-frame"><img class="uca-logo" src="assets/logo-uca.png" alt="Universidad de Cádiz logo" loading="lazy"></span><strong>Universidad de Cádiz</strong><small>Spain · University</small>
+        <span class="logo-hint">Select to highlight</span>
+      </button>
+      <a class="institution-link" href="https://www.uca.es/" target="_blank" rel="noopener noreferrer">Visit institution ↗</a>
+    </div></div>
+    <div class="network-foot"><figure class="accred-stamp"><img src="assets/accredited.png" alt="Accredited stamp"><figcaption>Accredited institutions<small>Co-authored, peer-reviewed research</small></figcaption></figure><p class="network-note">Institutional marks are displayed to identify the affiliations of individual scientists involved in collaborative research; their inclusion does not imply formal institutional partnership, endorsement or sponsorship.</p></div>
+  </div>
+</section>
+<section class="section recognition" id="recognition">
+  <div class="wrap recognition-layout">
+    <div class="seal-card reveal"><div class="seal-plate"><img class="seal-banner" src="assets/msca-banner.png" alt="Marie Skłodowska-Curie Actions banner with the European Commission emblem"><div class="seal-body"><span class="seal-kicker">Evaluation score</span><span class="seal-score">89.6<i>%</i></span><span class="seal-meta">Seal of Excellence &middot; PURE-H2 &middot; Proposal 101275923</span><a class="seal-cta" href="assets/Seal-of-Excellence.pdf" target="_blank" rel="noopener">View the certificate (PDF)</a></div></div></div>
+    <div class="recognition-copy reveal">
+      <span class="eyebrow">European research recognition</span>
+      <h2>Marie Skłodowska-Curie<br>Seal of Excellence.</h2>
+      <p class="recognition-lead">PURE-H2 — Polyaniline nanohybrids for pollutant uptake, water remediation, and green hydrogen production.</p>
+      <p>My postdoctoral proposal was submitted with the Universidade de Vigo under the Horizon Europe MSCA Postdoctoral Fellowships 2025 call. Following evaluation by an international panel of independent experts, it was recognised as a high-quality proposal in a highly competitive process and awarded the Seal of Excellence. It could not be funded because of budgetary constraints and was recommended by the European Commission for funding from other sources.</p>
+      <div class="project-meta"><span>Horizon Europe · MSCA PF 2025</span><span>Project 101275923</span><span>17 February 2026</span></div>
+      <div class="recognition-actions"><a class="btn" href="assets/Seal-of-Excellence.pdf" target="_blank" rel="noopener">View official certificate ↗</a><a class="btn btn-ghost" href="assets/Seal-of-Excellence.pdf" download>Download PDF ↓</a></div>
+      <p class="recognition-footnote">The Seal of Excellence recognises proposal quality; it does not indicate that the project received MSCA funding.</p>
+    </div>
+  </div>
+</section>
+<section class="section collab" id="services">
+  <div class="wrap collab-grid">
+    <div class="reveal"><span class="eyebrow">Ways to collaborate</span><h2>From a research question to a clearer answer.</h2><p>I support researchers and teams working in chemistry, materials and environmental science through scientific editing, manuscript review, experimental design and data interpretation.</p><p class="muted">The services below reflect work performed on my own publications or as a journal referee.</p></div>
+    <div class="offer-grid" style="margin-top:0;grid-template-columns:1fr 1fr">
+      <article class="offer-card reveal"><span class="offer-num">01</span><h3>Scientific editing</h3><p>Line-by-line editing that improves grammar, clarity and flow while preserving scientific meaning.</p><ul><li>Journal style and nomenclature</li><li>Units, captions and SI consistency</li></ul><button class="service-toggle" type="button" aria-expanded="false">Explore this service <span aria-hidden="true">＋</span></button>
+      <div class="service-detail" hidden>
+        <img src="assets/service-scientific-editing.jpg" alt="Scientific manuscript editing workspace" loading="lazy">
+        <p class="service-detail-caption">Scientific manuscript editing workspace. Illustrative visual created for this portfolio.</p>
+      </div></article>
+      <article class="offer-card reveal"><span class="offer-num">02</span><h3>Pre-submission review</h3><p>A critical review of whether the data support the manuscript's claims and mechanism.</p><ul><li>Controls and interpretation</li><li>Journal fit and cover letter</li></ul><button class="service-toggle" type="button" aria-expanded="false">Explore this service <span aria-hidden="true">＋</span></button>
+      <div class="service-detail" hidden>
+        <img src="assets/service-pre-submission.jpg" alt="Pre-submission manuscript review and annotated research paper" loading="lazy">
+        <p class="service-detail-caption">Pre-submission manuscript review and annotated research paper. Illustrative visual created for this portfolio.</p>
+      </div></article>
+      <article class="offer-card reveal"><span class="offer-num">03</span><h3>Experimental design</h3><p>Statistical designs that help separate variables and evaluate process conditions.</p><ul><li>RSM and Box–Behnken</li><li>ANOVA and model validation</li></ul><button class="service-toggle" type="button" aria-expanded="false">Explore this service <span aria-hidden="true">＋</span></button>
+      <div class="service-detail" hidden>
+        <img src="assets/service-experimental-design.jpg" alt="Experimental design and response-surface analysis" loading="lazy">
+        <p class="service-detail-caption">Experimental design and response-surface analysis. Illustrative visual created for this portfolio.</p>
+      </div></article>
+      <article class="offer-card reveal"><span class="offer-num">04</span><h3>Data analysis</h3><p>Fitting and deconvolution to turn raw instrument output into defensible conclusions.</p><ul><li>Isotherms and kinetics</li><li>XPS and EIS analysis</li></ul><button class="service-toggle" type="button" aria-expanded="false">Explore this service <span aria-hidden="true">＋</span></button>
+      <div class="service-detail" hidden>
+        <img src="assets/fig-xps.jpg" alt="X-ray photoelectron spectra of PPy/ZnCo2O4: survey scan and fitted high-resolution N 1s, C 1s and O 1s regions with component binding energies" loading="lazy">
+        <p class="service-detail-caption">XPS of PPy/ZnCo<sub>2</sub>O<sub>4</sub>: (a) survey scan, (b) N&nbsp;1s, (c) C&nbsp;1s and (d) O&nbsp;1s deconvoluted into fitted components with their binding energies. From my own published work.</p>
+      </div></article>
+      <article class="offer-card reveal"><span class="offer-num">05</span><h3>Scientific figures</h3><p>Publication-quality figures and graphical abstracts built to journal specifications.</p><ul><li>Multi-panel composition</li><li>Process schematics</li></ul><button class="service-toggle" type="button" aria-expanded="false">Explore this service <span aria-hidden="true">＋</span></button>
+      <div class="service-detail" hidden>
+        <img src="assets/service-figures.jpg" alt="Scientific graphical abstract and mechanism visualization" loading="lazy">
+        <p class="service-detail-caption">Scientific graphical abstract and mechanism visualization. Illustrative visual created for this portfolio.</p>
+      </div></article>
+      <article class="offer-card reveal"><span class="offer-num">06</span><h3>Water-treatment consulting</h3><p>Evaluating treatment routes, catalyst screening and performance in real water matrices.</p><ul><li>AOP selection</li><li>Adsorbent and catalyst screening</li></ul><button class="service-toggle" type="button" aria-expanded="false">Explore this service <span aria-hidden="true">＋</span></button>
+      <div class="service-detail" hidden>
+        <img src="assets/service-water-treatment.jpg" alt="Catalytic water treatment and advanced oxidation reactor" loading="lazy">
+        <p class="service-detail-caption">Catalytic water treatment and advanced oxidation reactor. Illustrative visual created for this portfolio.</p>
+      </div></article>
+    </div>
+    <p class="muted" style="grid-column:1/-1;font-size:12px;margin-top:18px">Pricing is quoted per project, with the scope agreed before work begins. Unpublished work remains confidential, and an NDA can be arranged. I do not offer pilot-plant operation, membrane-process development or biological-treatment services.</p>
+  </div>
+</section>
+<section class="section wrap">
+  <div class="section-head reveal"><div><span class="eyebrow">A clear working process</span><h2>Thoughtful work.<br>Transparent steps.</h2></div><p class="section-lead">A practical framework for research support, from defining the question through delivery and revision.</p></div>
+  <div class="process">
+    <div class="process-step reveal"><span class="step-num">STEP 01</span><h3>Share the material</h3><p>A manuscript, dataset, raw spectra or a description of the water-treatment challenge.</p></div>
+    <div class="process-step reveal"><span class="step-num">STEP 02</span><h3>Define the scope</h3><p>Clarify the problem, proposed approach, deliverables and expected timeline before starting.</p></div>
+    <div class="process-step reveal"><span class="step-num">STEP 03</span><h3>Work through the evidence</h3><p>Deliverables include the reasoning behind the choices, not only the final output.</p></div>
+    <div class="process-step reveal"><span class="step-num">STEP 04</span><h3>Review and refine</h3><p>One revision is included to address points that need clarification or adjustment.</p></div>
+  </div>
+</section>
+<section class="section contact-section" id="contact">
+  <div class="wrap"><div class="contact-box reveal"><div class="contact-inner"><span class="eyebrow">Start a conversation</span><h2>Have a research question<br>worth exploring?</h2><p>For research collaborations, academic opportunities, scientific editing or consulting, send a short message describing your project and what you would like to achieve.</p><a class="contact-mail" href="mailto:hamid.zouggari@uvigo.gal">hamid.zouggari@uvigo.gal</a>
+    <div class="contact-actions"><a class="btn" href="mailto:hamid.zouggari@uvigo.gal?subject=Research%20collaboration%20or%20project%20enquiry">Email me <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><a class="btn btn-ghost" href="assets/Hamid_Zouggari_Academic_CV_Public.pdf" download="Hamid_Zouggari_Academic_CV.pdf">Download CV ↓</a><a class="btn btn-ghost" href="https://www.linkedin.com/in/hamid-zouggari-6286281ba/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><button class="btn btn-ghost" id="copyEmail">Copy email address</button><a class="btn btn-ghost" href="https://scholar.google.com/citations?user=4faWDJEAAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a></div>
+    <div class="contact-meta"><span>⌖ Agadir, Morocco</span><span>◌ Research &amp; international collaboration</span><span>✉ English · French · Arabic</span></div>
+  </div></div></div>
+</section>
+</main>
+<footer><div class="wrap footer-in"><div><div class="footer-brand">Hamid Zouggari, PhD</div><div class="footer-note">Materials chemistry · Water treatment · Catalysis</div></div><div class="footer-note">© <span id="yearNow">2026</span> Dr. Hamid Zouggari · Figures from the author's research</div><a class="back-top" href="#top">Back to top ↑</a></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite">Email address copied</div>
+<script>
+(() => {
+  const $ = (s, root=document) => root.querySelector(s);
+  const $$ = (s, root=document) => [...root.querySelectorAll(s)];
+  // Top reading progress
+  const progress = $('#progress');
+  const updateProgress = () => { const max = document.documentElement.scrollHeight - innerHeight; progress.style.width = `${max > 0 ? (scrollY / max) * 100 : 0}%`; };
+  addEventListener('scroll', updateProgress, {passive:true}); updateProgress();
+  // Mobile navigation
+  const menuBtn = $('#menuToggle'), navLinks = $('#navLinks');
+  menuBtn.addEventListener('click', () => { const open = navLinks.classList.toggle('open'); menuBtn.setAttribute('aria-expanded', String(open)); menuBtn.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation'); });
+  $$('#navLinks a').forEach(a => a.addEventListener('click', () => { navLinks.classList.remove('open'); menuBtn.setAttribute('aria-expanded','false'); }));
+  // Light / dark appearance toggle
+  const themeBtn = $('#themeToggle');
+  themeBtn.addEventListener('click', () => { document.body.classList.toggle('dark-mode'); const dark = document.body.classList.contains('dark-mode'); themeBtn.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme'); });
+  // Reveal elements when they enter the viewport
+  const revealObserver = new IntersectionObserver(entries => entries.forEach(entry => { if(entry.isIntersecting){ entry.target.classList.add('visible'); revealObserver.unobserve(entry.target); } }), {threshold:.12});
+  $$('.reveal').forEach(el => revealObserver.observe(el));
+  // Count-up metrics when the strip becomes visible
+  const statsStrip = $('.stats');
+  let counted = false;
+  const countObserver = new IntersectionObserver(entries => {
+    if(entries.some(entry => entry.isIntersecting) && !counted){
+      counted = true;
+      $$('[data-count]').forEach(node => {
+        const target = Number(node.dataset.count); const start = performance.now(); const duration = 850;
+        const tick = now => { const t = Math.min(1, (now-start)/duration); const eased = 1-Math.pow(1-t,3); node.textContent = Math.round(target*eased).toLocaleString(); if(t<1) requestAnimationFrame(tick); };
+        requestAnimationFrame(tick);
+      });
+      countObserver.disconnect();
+    }
+  }, {threshold:.25});
+  countObserver.observe(statsStrip);
+  // Expand research cards
+  $$('.expand-btn').forEach(btn => btn.addEventListener('click', () => { const card = btn.closest('.research-card'); const open = card.classList.toggle('open'); btn.setAttribute('aria-expanded', String(open)); btn.firstChild.textContent = open ? 'Hide methods ' : 'Explore methods '; }));
+  // Expertise tabs
+  const tabs = $$('.tab');
+  tabs.forEach(tab => tab.addEventListener('click', () => { tabs.forEach(t => { t.setAttribute('aria-selected', String(t===tab)); const panel = document.getElementById(t.getAttribute('aria-controls')); panel.hidden = t!==tab; }); }));
+  // Publication search + year filters
+  let activeYear = 'all'; const search = $('#pubSearch'), pubItems = $$('.pub-item'), empty = $('#pubEmpty');
+  const filterPubs = () => { const term = search.value.trim().toLowerCase(); let count = 0; pubItems.forEach(item => { const yearMatch = activeYear==='all' || item.dataset.year===activeYear; const textMatch = !term || (item.dataset.search+' '+item.innerText).toLowerCase().includes(term); const show = yearMatch && textMatch; item.hidden = !show; if(show) count++; }); empty.style.display = count ? 'none' : 'block'; };
+  search.addEventListener('input', filterPubs);
+  $$('.filter-btn').forEach(btn => btn.addEventListener('click', () => { activeYear = btn.dataset.year; $$('.filter-btn').forEach(b => b.setAttribute('aria-pressed', String(b===btn))); filterPubs(); }));
+  // Copy email address
+  $('#copyEmail').addEventListener('click', async () => { const email='hamid.zouggari@uvigo.gal'; try { await navigator.clipboard.writeText(email); showToast('Email address copied'); } catch { showToast(email); } });
+  let toastTimer; function showToast(message){ const toast=$('#toast'); toast.textContent=message; toast.classList.add('show'); clearTimeout(toastTimer); toastTimer=setTimeout(()=>toast.classList.remove('show'),2400); }
+  // Small finishing details
+  $('#yearNow').textContent = new Date().getFullYear();
+  const sections = $$('main section[id]'); const links = $$('#navLinks a');
+  const sectionObserver = new IntersectionObserver(entries => entries.forEach(entry => { if(entry.isIntersecting){ links.forEach(link => link.classList.toggle('active', link.getAttribute('href')==='#'+entry.target.id)); } }), {rootMargin:'-35% 0px -55% 0px'});
+  sections.forEach(section => sectionObserver.observe(section));
+})();
+</script>
+<script>
+/* Animated hero: pollutant molecules drift in, lock onto the porous carbocatalyst surface. */
+(function(){
+  var cv = document.querySelector('.hero-fx');
+  var media = document.querySelector('.hero-media');
+  if(!cv || !media || !cv.getContext) return;
+  var ctx = cv.getContext('2d');
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var IW = 1600, IH = 900;              // hero-capture.jpg natural size
+  var SX = 0.645, SY = 0.445, SR = 0.139; // sphere centre (frac of W/H) and radius (frac of W)
+  var OPX = 0.60, OPY = 0.48;             // must match .hero-bg object-position
+  var G = {w:0,h:0,cx:0,cy:0,r:0,k:1};
+
+  function geom(){
+    var w = media.clientWidth, h = media.clientHeight;
+    // .hero-drift is inset -2% of the media box
+    var dw = w*1.04, dh = h*1.04;
+    var s  = Math.max(dw/IW, dh/IH);
+    var iw = IW*s, ih = IH*s;
+    var ox = (dw-iw)*OPX, oy = (dh-ih)*OPY;
+    G.w = dw; G.h = dh;
+    G.cx = ox + SX*IW*s;
+    G.cy = oy + SY*IH*s;
+    G.r  = SR*IW*s;
+    G.k  = Math.max(0.62, Math.min(1.5, Math.min(dw,dh)/760));
+  }
+  function resize(){
+    geom();
+    var dpr = Math.min(window.devicePixelRatio||1, 2);
+    cv.width  = Math.round(G.w*dpr);
+    cv.height = Math.round(G.h*dpr);
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+  }
+
+  var CR_GOLD='#e0a23e', CR_RED='#d6452c', RING='#cdd7de', S_YEL='#e8c23c', N_BLU='#4f84d8', BOND='rgba(205,215,222,.55)';
+
+  function Mol(kind){ this.kind = kind; this.spawn(true); }
+  Mol.prototype.spawn = function(first){
+    var a = Math.random()*Math.PI*2;
+    var d = G.r*(first ? (2.2+Math.random()*3.4) : (3.0+Math.random()*2.6));
+    this.x = G.cx + Math.cos(a)*d;
+    this.y = G.cy + Math.sin(a)*d*0.72;
+    this.state = 'free';
+    this.sp = (0.16 + Math.random()*0.30) * G.k;
+    this.ph = Math.random()*Math.PI*2;
+    this.wob = 0.5 + Math.random()*1.1;
+    this.rot = Math.random()*Math.PI*2;
+    this.spin = (Math.random()-0.5)*0.011;
+    this.sz = (0.80 + Math.random()*0.55) * G.k;
+    this.al = 0;
+    this.hold = 0;
+    this.flash = 0;
+  };
+  Mol.prototype.step = function(dt, t, bound){
+    this.rot += this.spin*dt;
+    if(this.state === 'free'){
+      if(this.al < 1) this.al = Math.min(1, this.al + dt*0.018);
+      var dx = G.cx - this.x, dy = G.cy - this.y;
+      var dist = Math.sqrt(dx*dx + dy*dy) || 1;
+      var ease = 1 + (dist/(G.r*3.2));           // faster when far, slows on approach
+      this.x += (dx/dist)*this.sp*ease*dt;
+      this.y += (dy/dist)*this.sp*ease*dt;
+      this.x += Math.cos(t*0.0013 + this.ph)*this.wob*0.22*G.k;
+      this.y += Math.sin(t*0.0016 + this.ph)*this.wob*0.26*G.k;
+      if(dist < G.r*1.06){
+        if(bound >= 15){ this.al = 0; this.spawn(); return 0; }
+        this.state = 'bound';
+        this.ang = Math.atan2(this.y-G.cy, this.x-G.cx);
+        this.rr  = dist;
+        this.hold = 5200 + Math.random()*5200;
+        this.flash = 1;
+        return 1;
+      }
+      return 0;
+    }
+    // bound: settle onto the surface, glow, hold, then release
+    var target = G.r*0.955;
+    this.rr += (target - this.rr) * Math.min(1, dt*0.010);
+    this.ang += 0.00016*dt;
+    this.x = G.cx + Math.cos(this.ang)*this.rr;
+    this.y = G.cy + Math.sin(this.ang)*this.rr;
+    if(this.flash > 0) this.flash = Math.max(0, this.flash - dt*0.0022);
+    this.hold -= dt;
+    if(this.hold < 900){ this.al = Math.max(0, this.al - dt*0.0014); }
+    if(this.hold <= 0 || this.al <= 0){ this.spawn(); return -1; }
+    return 0;
+  };
+  Mol.prototype.draw = function(){
+    var s = this.sz, a = this.al;
+    if(a <= 0.01) return;
+    ctx.save();
+    ctx.translate(this.x, this.y);
+    ctx.rotate(this.rot);
+    ctx.globalAlpha = a;
+    if(this.flash > 0){
+      ctx.globalAlpha = a*this.flash*0.5;
+      ctx.beginPath();
+      ctx.arc(0,0, 16*s*(1.6-this.flash), 0, 6.2832);
+      ctx.strokeStyle = 'rgba(120,225,200,.9)';
+      ctx.lineWidth = 1.4*s;
+      ctx.stroke();
+      ctx.globalAlpha = a;
+    }
+    if(this.kind === 'cr'){
+      ctx.strokeStyle = BOND; ctx.lineWidth = 1.25*s;
+      var o = [[0,-8],[7,4],[-7,4],[0,8.5]];
+      ctx.beginPath();
+      for(var i=0;i<4;i++){ ctx.moveTo(0,0); ctx.lineTo(o[i][0]*s, o[i][1]*s); }
+      ctx.stroke();
+      for(var j=0;j<4;j++){ dot(o[j][0]*s, o[j][1]*s, 2.5*s, CR_RED); }
+      dot(0,0, 4.1*s, CR_GOLD);
+    } else {
+      ctx.strokeStyle = RING; ctx.lineWidth = 1.2*s; ctx.globalAlpha = a*0.85;
+      ctx.beginPath();
+      for(var k=0;k<6;k++){
+        var ang = k*Math.PI/3, px = Math.cos(ang)*6.4*s, py = Math.sin(ang)*6.4*s;
+        k ? ctx.lineTo(px,py) : ctx.moveTo(px,py);
+      }
+      ctx.closePath(); ctx.stroke();
+      ctx.globalAlpha = a;
+      ctx.beginPath(); ctx.moveTo(6.4*s,0); ctx.lineTo(12*s,0); ctx.stroke();
+      dot(12.4*s, 0, 3.3*s, S_YEL);
+      dot(16.6*s, 2.6*s, 2.4*s, N_BLU);
+      dot(-6.4*s, 0, 2.0*s, 'rgba(225,235,240,.9)');
+    }
+    ctx.restore();
+  };
+  function dot(x,y,r,c){ ctx.beginPath(); ctx.arc(x,y,r,0,6.2832); ctx.fillStyle=c; ctx.fill(); }
+
+  function Bub(){ this.spawn(true); }
+  Bub.prototype.spawn = function(first){
+    this.x = Math.random()*G.w;
+    this.y = first ? Math.random()*G.h : G.h + 14;
+    this.r = (1.1 + Math.random()*3.0)*G.k;
+    this.v = (0.030 + Math.random()*0.075)*G.k;
+    this.ph = Math.random()*6.2832;
+    this.al = 0.10 + Math.random()*0.26;
+  };
+  Bub.prototype.step = function(dt, t){
+    this.y -= this.v*dt;
+    this.x += Math.sin(t*0.0011 + this.ph)*0.14*G.k;
+    if(this.y < -14) this.spawn();
+  };
+  Bub.prototype.draw = function(){
+    ctx.globalAlpha = this.al;
+    ctx.beginPath(); ctx.arc(this.x,this.y,this.r,0,6.2832);
+    ctx.strokeStyle = 'rgba(214,239,245,.85)'; ctx.lineWidth = 1; ctx.stroke();
+    ctx.globalAlpha = this.al*0.5;
+    ctx.beginPath(); ctx.arc(this.x-this.r*0.3,this.y-this.r*0.3,this.r*0.34,0,6.2832);
+    ctx.fillStyle = '#eaf7fb'; ctx.fill();
+  };
+
+  var mols = [], bubs = [], bound = 0;
+  function build(){
+    resize();
+    var area = G.w*G.h, nm = Math.round(Math.max(13, Math.min(26, area/42000)));
+    var nb = Math.round(Math.max(14, Math.min(34, area/26000)));
+    mols = []; bubs = []; bound = 0;
+    for(var i=0;i<nm;i++) mols.push(new Mol(i%2 ? 'cr' : 'smx'));
+    for(var j=0;j<nb;j++) bubs.push(new Bub());
+  }
+
+  var last = 0, running = true;
+  function frame(now){
+    if(!running) return;
+    var dt = Math.min(48, now - (last||now)); last = now;
+    ctx.clearRect(0,0,G.w,G.h);
+    // faint halo marking the active capture shell
+    var pulse = 0.5 + 0.5*Math.sin(now*0.00085);
+    ctx.globalAlpha = 0.055 + pulse*0.055;
+    ctx.beginPath(); ctx.arc(G.cx, G.cy, G.r*1.10, 0, 6.2832);
+    ctx.strokeStyle = '#7fe3cb'; ctx.lineWidth = 1.3*G.k; ctx.stroke();
+    ctx.globalAlpha = 1;
+    for(var b=0;b<bubs.length;b++){ bubs[b].step(dt, now); bubs[b].draw(); }
+    ctx.globalAlpha = 1;
+    for(var m=0;m<mols.length;m++){ bound += mols[m].step(dt, now, bound); mols[m].draw(); }
+    if(bound < 0) bound = 0;
+    ctx.globalAlpha = 1;
+    requestAnimationFrame(frame);
+  }
+
+  function staticFrame(){
+    ctx.clearRect(0,0,G.w,G.h);
+    for(var b=0;b<bubs.length;b++) bubs[b].draw();
+    ctx.globalAlpha = 1;
+    for(var m=0;m<mols.length;m++) mols[m].draw();
+    ctx.globalAlpha = 1;
+  }
+
+  function start(){
+    build();
+    if(reduce){ for(var i=0;i<mols.length;i++) mols[i].al = 1; staticFrame(); return; }
+    last = 0; running = true; requestAnimationFrame(frame);
+  }
+
+  var rt;
+  window.addEventListener('resize', function(){ clearTimeout(rt); rt = setTimeout(function(){
+    var wasRunning = running; running = false;
+    build(); if(reduce){ for(var i=0;i<mols.length;i++) mols[i].al=1; staticFrame(); }
+    else if(wasRunning!==undefined){ running = true; last = 0; requestAnimationFrame(frame); }
+  }, 180); });
+
+  document.addEventListener('visibilitychange', function(){
+    if(reduce) return;
+    if(document.hidden){ running = false; }
+    else if(!running){ running = true; last = 0; requestAnimationFrame(frame); }
+  });
+
+  var img = document.querySelector('.hero-bg');
+  if(img && !img.complete){ img.addEventListener('load', start, {once:true}); img.addEventListener('error', start, {once:true}); }
+  else start();
+})();
+</script>
+
+<script>
+(() => {
+  // Click or keyboard-activate an institution to reveal its full-colour identity.
+  document.querySelectorAll('.logo-select').forEach(button => {
+    button.addEventListener('click', () => {
+      const card = button.closest('.logo-card');
+      const selected = !card.classList.contains('is-selected');
+      card.classList.toggle('is-selected', selected);
+      button.setAttribute('aria-pressed', String(selected));
+      const hint = button.querySelector('.logo-hint');
+      if (hint) hint.textContent = selected ? 'Colour identity active' : 'Select to highlight';
+    });
+  });
+  // Expand each service card to reveal its dedicated illustrative visual.
+  document.querySelectorAll('.service-toggle').forEach(button => {
+    button.addEventListener('click', () => {
+      const card = button.closest('.offer-card');
+      const panel = card.querySelector('.service-detail');
+      const expanded = button.getAttribute('aria-expanded') === 'true';
+      button.setAttribute('aria-expanded', String(!expanded));
+      panel.hidden = expanded;
+      card.classList.toggle('service-open', !expanded);
+      button.firstChild.textContent = expanded ? 'Explore this service ' : 'Hide service visual ';
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
