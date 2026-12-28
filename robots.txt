@@ -1,5 +1,4 @@
-# Replace example.com with your real domain before uploading.
 User-agent: *
 Allow: /
 
-Sitemap: https://example.com/sitemap.xml
+Sitemap: https://hamid-zouggari.github.io/sitemap.xml
